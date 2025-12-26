@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+requests
+beautifulsoup4
+newspaper3k
+transformers
+torch
+sentencepiece
+konlpy
